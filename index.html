@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pet Feliz</title>
+  <link href="./src/output.css" rel="stylesheet">
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+  <!-- HEADER -->
+  <header class="bg-white shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex flex-col md:flex-row items-center justify-between">
+      <div class="size-32">
+        <img src="./src/Logo.png">
+      </div>
+      <h1 class="text-2xl font-bold text-indigo-600">
+        Pet Feliz
+      </h1>
+
+      <nav class="mt-4 md:mt-0">
+        <ul class="flex gap-6 text-sm md:text-base font-medium">
+          <li><a href="#home" class="hover:text-indigo-600 transition">Início</a></li>
+          <li><a href="#produtos" class="hover:text-indigo-600 transition">Produtos</a></li>
+          <li><a href="#depoimentos" class="hover:text-indigo-600 transition">Depoimentos</a></li>
+          <li><a href="#contato" class="hover:text-indigo-600 transition">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="py-16">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col lg:flex-row items-center gap-10">
+      
+      <div class="flex-1">
+        <h2 class="text-4xl md:text-5xl font-bold leading-tight">
+          O melhor para o seu pet
+        </h2>
+
+        <p class="mt-4 text-lg text-slate-600">
+          Encontre produtos de qualidade, conforto e diversão para seu melhor amigo.
+        </p>
+
+        <button class="mt-6 px-6 py-3 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 transition">
+          Comprar agora
+        </button>
+      </div>
+
+      <div class="flex-1">
+        <img
+          src="./src/dog.jpg"
+          alt="Pet feliz"
+          class="w-full rounded-xl shadow-md object-cover"
+        />
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PRODUTOS -->
+  <section id="produtos" class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-10">
+        Produtos em destaque
+      </h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+        <div class="bg-slate-50 rounded-xl shadow-sm p-4">
+          <img src="./src/cama.jpg" alt="Caminha" class="rounded-lg mb-4 w-full h-48 object-cover">
+          <h3 class="text-xl font-semibold">Caminha Premium</h3>
+          <p class="text-slate-600 mt-2">Máximo conforto para o descanso do seu pet.</p>
+          <span class="block mt-3 font-bold text-indigo-600">R$ 89,90</span>
+        </div>
+
+        <div class="bg-slate-50 rounded-xl shadow-sm p-4">
+          <img src="./src/toy.jpg" alt="Brinquedo" class="rounded-lg mb-4 w-full h-48 object-cover">
+          <h3 class="text-xl font-semibold">Brinquedo Mordedor</h3>
+          <p class="text-slate-600 mt-2">Diversão garantida e resistência.</p>
+          <span class="block mt-3 font-bold text-indigo-600">R$ 24,90</span>
+        </div>
+
+        <div class="bg-slate-50 rounded-xl shadow-sm p-4">
+          <img src="./src/coleira.jpg" alt="Coleira" class="rounded-lg mb-4 w-full h-48 object-cover">
+          <h3 class="text-xl font-semibold">Coleira Luxo</h3>
+          <p class="text-slate-600 mt-2">Segurança e estilo para passeios.</p>
+          <span class="block mt-3 font-bold text-indigo-600">R$ 39,90</span>
+        </div>
+
+        <div class="bg-slate-50 rounded-xl shadow-sm p-4">
+          <img src="./src/comedouro.jpg" alt="Comedouro" class="rounded-lg mb-4 w-full h-48 object-cover">
+          <h3 class="text-xl font-semibold">Comedouro Smart</h3>
+          <p class="text-slate-600 mt-2">Praticidade no dia a dia.</p>
+          <span class="block mt-3 font-bold text-indigo-600">R$ 59,90</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section id="depoimentos" class="py-16">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-10">
+        Depoimentos
+      </h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        
+        <div class="bg-white p-6 rounded-xl shadow-sm">
+          <p>"Meu cachorro amou a caminha, super confortável!"</p>
+          <span class="block mt-4 font-semibold">Ana Paula</span>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow-sm">
+          <p>"Produtos de ótima qualidade e entrega rápida."</p>
+          <span class="block mt-4 font-semibold">Carlos Henrique</span>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow-sm">
+          <p>"A melhor loja pet que já comprei."</p>
+          <span class="block mt-4 font-semibold">Fernanda Lima</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato" class="py-16 bg-white">
+    <div class="max-w-3xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-8">
+        Entre em contato
+      </h2>
+
+      <div class="bg-slate-50 rounded-xl shadow-sm p-6">
+        <p><strong>Email:</strong> contato@petfeliz.com</p>
+        <p class="mb-6"><strong>Telefone:</strong> (71) 99999-9999</p>
+
+        <form class="space-y-4">
+          <input
+            type="text"
+            placeholder="Seu nome"
+            class="w-full border border-slate-300 rounded-lg px-4 py-3"
+          />
+
+          <input
+            type="email"
+            placeholder="Seu e-mail"
+            class="w-full border border-slate-300 rounded-lg px-4 py-3"
+          />
+
+          <textarea
+            placeholder="Sua mensagem"
+            class="w-full border border-slate-300 rounded-lg px-4 py-3 h-32"
+          ></textarea>
+
+          <button
+            type="submit"
+            class="px-6 py-3 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 transition"
+          >
+            Enviar
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
